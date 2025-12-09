@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="600.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.ManajemenPelangganController">
+   <children>
+      <Label layoutX="20.0" layoutY="20.0" text="Kelola Pelanggan">
+         <font><Font name="System Bold" size="18.0" /></font>
+      </Label>
+      <Button layoutX="500.0" layoutY="20.0" mnemonicParsing="false" onAction="#handleBack" text="Kembali" />
+
+      <Label layoutX="20.0" layoutY="60.0" text="Nama" />
+      <TextField fx:id="txtPelangganNama" layoutX="100.0" layoutY="56.0" prefWidth="300.0" />
+      <Label layoutX="20.0" layoutY="100.0" text="Email" />
+      <TextField fx:id="txtPelangganEmail" layoutX="100.0" layoutY="96.0" prefWidth="300.0" />
+      <Label layoutX="20.0" layoutY="140.0" text="Telepon" />
+      <TextField fx:id="txtPelangganTelepon" layoutX="100.0" layoutY="136.0" prefWidth="300.0" />
+
+      <HBox layoutX="100.0" layoutY="180.0" spacing="10.0">
+         <Button onAction="#handleTambah" text="Add" />
+         <Button onAction="#handleEdit" text="Edit" />
+         <Button onAction="#handleHapus" text="Delete" />
+      </HBox>
+
+      <TableView fx:id="tablePelanggan" layoutX="20.0" layoutY="220.0" prefHeight="350.0" prefWidth="560.0">
+        <columns>
+          <TableColumn fx:id="colPelangganNama" prefWidth="200.0" text="Nama" />
+          <TableColumn fx:id="colPelangganEmail" prefWidth="200.0" text="Email" />
+          <TableColumn fx:id="colPelangganTelp" prefWidth="150.0" text="Telepon" />
+        </columns>
+      </TableView>
+   </children>
+</AnchorPane>

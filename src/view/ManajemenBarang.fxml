@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="600.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.ManajemenBarangController">
+   <children>
+      <Label layoutX="20.0" layoutY="20.0" text="Kelola Barang">
+         <font><Font name="System Bold" size="18.0" /></font>
+      </Label>
+      <Button layoutX="500.0" layoutY="20.0" mnemonicParsing="false" onAction="#handleBack" text="Kembali" />
+
+      <Label layoutX="20.0" layoutY="60.0" text="Nama" />
+      <TextField fx:id="txtBarangNama" layoutX="100.0" layoutY="56.0" prefWidth="300.0" />
+      <Label layoutX="20.0" layoutY="100.0" text="Merk" />
+      <TextField fx:id="txtBarangMerk" layoutX="100.0" layoutY="96.0" prefWidth="300.0" />
+      <Label layoutX="20.0" layoutY="140.0" text="Harga" />
+      <TextField fx:id="txtBarangHarga" layoutX="100.0" layoutY="136.0" prefWidth="300.0" />
+      <Label layoutX="20.0" layoutY="180.0" text="Stok" />
+      <TextField fx:id="txtBarangStok" layoutX="100.0" layoutY="176.0" prefWidth="300.0" />
+
+      <HBox layoutX="100.0" layoutY="220.0" spacing="10.0">
+         <Button onAction="#handleTambah" text="Add" />
+         <Button onAction="#handleEdit" text="Edit" />
+         <Button onAction="#handleHapus" text="Delete" />
+      </HBox>
+
+      <TableView fx:id="tableBarang" layoutX="20.0" layoutY="260.0" prefHeight="300.0" prefWidth="560.0">
+        <columns>
+          <TableColumn fx:id="colBarangNama" prefWidth="150.0" text="Nama" />
+          <TableColumn fx:id="colBarangMerk" prefWidth="150.0" text="Merk" />
+          <TableColumn fx:id="colBarangHarga" prefWidth="150.0" text="Harga" />
+          <TableColumn fx:id="colBarangStok" prefWidth="100.0" text="Stok" />
+        </columns>
+      </TableView>
+   </children>
+</AnchorPane>

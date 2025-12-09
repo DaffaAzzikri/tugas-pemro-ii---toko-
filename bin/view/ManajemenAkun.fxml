@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="600.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.ManajemenAkunController">
+   <children>
+      <Label layoutX="20.0" layoutY="20.0" text=" Kelola Akun">
+         <font><Font name="System Bold" size="18.0" /></font>
+      </Label>
+      <Button layoutX="500.0" layoutY="20.0" mnemonicParsing="false" onAction="#handleBack" text="Kembali" />
+
+      <Label layoutX="20.0" layoutY="70.0" text="Username" />
+      <TextField fx:id="txtAkunUser" layoutX="100.0" layoutY="66.0" prefWidth="250.0" />
+      <Label layoutX="20.0" layoutY="110.0" text="Password" />
+      <TextField fx:id="txtAkunPass" layoutX="100.0" layoutY="106.0" prefWidth="250.0" />
+
+      <HBox layoutX="100.0" layoutY="150.0" spacing="10.0">
+         <children>
+            <Button onAction="#handleTambah" text="Add" />
+            <Button onAction="#handleEdit" text="Edit" />
+            <Button onAction="#handleHapus" text="Delete" />
+         </children>
+      </HBox>
+
+      <TableView fx:id="tableAkun" layoutX="20.0" layoutY="200.0" prefHeight="350.0" prefWidth="560.0">
+        <columns>
+          <TableColumn fx:id="colAkunUser" prefWidth="270.0" text="Username" />
+          <TableColumn fx:id="colAkunPass" prefWidth="270.0" text="Password" />
+        </columns>
+      </TableView>
+   </children>
+</AnchorPane>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="600.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.ManajemenTransaksiController">
+   <children>
+      <Label layoutX="20.0" layoutY="20.0" text="Kelola Transaksi">
+         <font><Font name="System Bold" size="18.0" /></font>
+      </Label>
+      <Button layoutX="500.0" layoutY="20.0" mnemonicParsing="false" onAction="#handleBack" text="Kembali" />
+
+      <Label layoutX="20.0" layoutY="60.0" text="Pelanggan" />
+      <ComboBox fx:id="cbJualPelanggan" layoutX="100.0" layoutY="56.0" prefWidth="300.0" />
+      <Label layoutX="20.0" layoutY="100.0" text="Barang" />
+      <ComboBox fx:id="cbJualBarang" layoutX="100.0" layoutY="96.0" prefWidth="300.0" />
+      <Label layoutX="20.0" layoutY="140.0" text="Jumlah" />
+      <TextField fx:id="txtJualJumlah" layoutX="100.0" layoutY="136.0" prefWidth="300.0" />
+      <Label layoutX="20.0" layoutY="180.0" text="Tanggal" />
+      <DatePicker fx:id="dateJualTanggal" layoutX="100.0" layoutY="176.0" prefWidth="300.0" />
+
+      <Button layoutX="100.0" layoutY="220.0" onAction="#handleTambah" text="Simpan Transaksi" />
+
+      <TableView fx:id="tableTransaksi" layoutX="20.0" layoutY="260.0" prefHeight="300.0" prefWidth="560.0">
+        <columns>
+          <TableColumn fx:id="colTransTanggal" prefWidth="100.0" text="Tanggal" />
+          <TableColumn fx:id="colTransPelanggan" prefWidth="150.0" text="Pelanggan" />
+          <TableColumn fx:id="colTransBarang" prefWidth="150.0" text="Barang" />
+          <TableColumn fx:id="colTransTotal" prefWidth="150.0" text="Total" />
+        </columns>
+      </TableView>
+   </children>
+</AnchorPane>
